@@ -1,0 +1,15 @@
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.cache
+.vs/
+*.user
+*.suo
+packages/
+*.nupkg
+connectionstring.config
+secrets.config
+Thumbs.db
+.DS_Store
